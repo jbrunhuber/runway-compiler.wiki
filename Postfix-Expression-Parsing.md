@@ -11,8 +11,8 @@ cat[1337].getMeowCnt()--;
 
 Will be represented as:
 
+![postfix tree diagram](http://i.imgur.com/TMLRByf.png?1)
 
-![postfix tree diagram](https://bitbucket-assetroot.s3.amazonaws.com/repository/54gnn6/2443576235-Unbenanntes%20Diagramm.png?Signature=RXOBaVL2lsfk27BPgEzHxxMcTwg%3D&Expires=1447318002&AWSAccessKeyId=0EMWEFSGA12Z1HF1TZ82)
 
 ## Implementation in runway ##
 
