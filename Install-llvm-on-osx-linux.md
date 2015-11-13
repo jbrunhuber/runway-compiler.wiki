@@ -1,7 +1,22 @@
-# OSX #
-_This is a short instruction how to get llvm on mac. For more information and a more detailed tutorial visit the [llvm page](http://llvm.org/docs/GettingStarted.html)_
 
-I presume you have installed the following applications: [xcode](https://itunes.apple.com/de/app/xcode/id497799835?mt=12) and [cmake](http://www.cmake.org/).
+_This is a short instruction how to get llvm. For more information and a more detailed tutorial visit the [llvm page](http://llvm.org/docs/GettingStarted.html)_
+
+### Mac OS X ###
+I presume you have installed the following applications: [xcode](https://itunes.apple.com/de/app/xcode/id497799835?mt=12) and [cmake](https://cmake.org/install/).
+
+### Linux ###
+_elementaryOS used in this tutorial_
+
+You need following tools:
+* [cmake](https://cmake.org/install/)
+* [c/c++ compiler](https://gcc.gnu.org/)
+* [Apache Subversion](https://subversion.apache.org/)
+
+You can install gcc with apt
+`sudo apt-get install build-essential`
+
+Subversion with
+`sudo apt-get install subversion`
 
 ## LLVM ##
 *[what is llvm?](https://en.wikipedia.org/wiki/LLVM)*
@@ -25,7 +40,7 @@ make
 make install
 ```
 This will install llvm on your system.
-*You don't need clang because clang is already installed on osx*
+*You can additionally install clang if you want on Linux. Check out to [clang documentation](http://clang.llvm.org/get_started.html)*
 
 ## gtest ##
 I use gtest as unit testing framework. *[What is gtest?](https://code.google.com/p/googletest/)*
