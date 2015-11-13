@@ -40,7 +40,8 @@ make
 make install
 ```
 This will install llvm on your system.
-*You can additionally install clang if you want on Linux. Check out to [clang documentation](http://clang.llvm.org/get_started.html)*
+
+*You can additionally install clang if you want on Linux. Check out the [clang documentation](http://clang.llvm.org/get_started.html)*
 
 ## gtest ##
 I use gtest as unit testing framework. *[What is gtest?](https://code.google.com/p/googletest/)*
