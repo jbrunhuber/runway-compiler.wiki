@@ -43,25 +43,8 @@ last_tmp_expr = primary_expr;
 
 So let's start to parse the rest using an infinite for loop. We can't do that recursively because postfix-expression are left-recursive so we can't build the tree.
 
+![code](https://s3.amazonaws.com/f.cl.ly/items/3w0t1I3Q3t1i341C3n1u/Bildschirmfoto%20vom%202015-11-13%2021%3A14%3A02.png)
 
-`for(;;) {
-	if (_current_token.textual_content == ".") {
-		//field access
-		nextToken(); //step '.'
-		FieldAccessPostFixExpression *field_access_expr = new FieldAccessPostFixExpression;
-		field_access_expr->identifier = _current_token.textual_content;
-		nextToken(); //step identifier
-		current_postfix_expr = field_access_expr;
-	} else if (_current_token.textual_content == "[") {
-		//array
-		ArrayPostFixExpression *array_postfix_expr = new ArrayPostFixExpression;
-		nextToken(); //step '['
-		Expression *array_index_expr = 0;
-		parseExpression(&array_index_expr);
-		array_postfix_expr->index = array_index_expr;
-		nextToken(); //step ']'
-		current_postfix_expr = array_postfix_expr;
-} ...`
 Now we iterate through the loop as long as no postfix symbols can be found. I determine which postfix-expression our token is and create a node for the right element so I don't have to cast the postfix-expression to its subtypes. At the end I set the current_postfix_expr to our postfix expression.
 
 
