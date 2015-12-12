@@ -44,9 +44,9 @@ This will install llvm on your system.
 *You can additionally install clang if you want on Linux. Check out the [clang documentation](http://clang.llvm.org/get_started.html)*
 
 ## gtest ##
-I use gtest as unit testing framework. *[What is gtest?](https://code.google.com/p/googletest/)*
+I use gtest as unit testing framework. *[What is gtest?](https://en.wikipedia.org/wiki/Google_Test)*
 
-[Download gtest 1.7](https://code.google.com/p/googletest/downloads/list) and unzip it. 
+[clone gtest](https://github.com/google/googletest). 
 Then go in the unzipped folder and create a build folder again. Go in it and then do the same above.
 ```
 cmake ..
